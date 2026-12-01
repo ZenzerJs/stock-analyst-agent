@@ -1,0 +1,52 @@
+{
+  "errors": [],
+  "market_date": "2026-12-01",
+  "tickers": {
+    "AAPL": {
+      "change_pct": -1.47,
+      "days_to_earnings": 58,
+      "name": "Apple Inc.",
+      "next_earnings": "2027-01-28",
+      "prev_close": 359.2894,
+      "price": 354.0,
+      "volume": 62154800
+    },
+    "AMZN": {
+      "change_pct": 1.45,
+      "days_to_earnings": 65,
+      "name": "Amazon.com, Inc.",
+      "next_earnings": "2027-02-04",
+      "prev_close": 255.05,
+      "price": 258.74,
+      "volume": 45621600
+    },
+    "MSFT": {
+      "change_pct": -1.77,
+      "days_to_earnings": 57,
+      "name": "Microsoft Corporation",
+      "next_earnings": "2027-01-27",
+      "prev_close": 495.98,
+      "price": 487.2,
+      "volume": 40253000
+    },
+    "NVDA": {
+      "change_pct": 1.84,
+      "days_to_earnings": 85,
+      "name": "NVIDIA Corporation",
+      "next_earnings": "2027-02-24",
+      "prev_close": 149.8,
+      "price": 152.55,
+      "volume": 281439000
+    },
+    "TSLA": {
+      "change_pct": 3.73,
+      "days_to_earnings": 57,
+      "name": "Tesla, Inc.",
+      "next_earnings": "2027-01-27",
+      "prev_close": 398.85,
+      "price": 413.73,
+      "volume": 46424800
+    }
+  },
+  "updated_at": "2026-12-01T04:03:49+00:00"
+}
