@@ -1,52 +1,52 @@
 {
   "errors": [],
-  "market_date": "2026-12-01",
+  "market_date": "2026-12-02",
   "tickers": {
     "AAPL": {
-      "change_pct": -1.47,
-      "days_to_earnings": 58,
+      "change_pct": -0.12,
+      "days_to_earnings": 57,
       "name": "Apple Inc.",
       "next_earnings": "2027-01-28",
-      "prev_close": 359.2894,
-      "price": 354.0,
-      "volume": 62154800
+      "prev_close": 351.6062,
+      "price": 351.19,
+      "volume": 38396200
     },
     "AMZN": {
-      "change_pct": 1.45,
-      "days_to_earnings": 65,
+      "change_pct": -0.25,
+      "days_to_earnings": 64,
       "name": "Amazon.com, Inc.",
       "next_earnings": "2027-02-04",
-      "prev_close": 255.05,
-      "price": 258.74,
-      "volume": 45621600
+      "prev_close": 263.1499,
+      "price": 262.48,
+      "volume": 56534200
     },
     "MSFT": {
-      "change_pct": -1.77,
-      "days_to_earnings": 57,
+      "change_pct": -0.15,
+      "days_to_earnings": 56,
       "name": "Microsoft Corporation",
       "next_earnings": "2027-01-27",
-      "prev_close": 495.98,
-      "price": 487.2,
-      "volume": 40253000
+      "prev_close": 476.1856,
+      "price": 475.46,
+      "volume": 34178800
     },
     "NVDA": {
-      "change_pct": 1.84,
-      "days_to_earnings": 85,
+      "change_pct": -0.05,
+      "days_to_earnings": 84,
       "name": "NVIDIA Corporation",
       "next_earnings": "2027-02-24",
-      "prev_close": 149.8,
-      "price": 152.55,
-      "volume": 281439000
+      "prev_close": 156.7546,
+      "price": 156.67,
+      "volume": 231589900
     },
     "TSLA": {
-      "change_pct": 3.73,
-      "days_to_earnings": 57,
+      "change_pct": 0.32,
+      "days_to_earnings": 56,
       "name": "Tesla, Inc.",
       "next_earnings": "2027-01-27",
-      "prev_close": 398.85,
-      "price": 413.73,
-      "volume": 46424800
+      "prev_close": 423.1,
+      "price": 424.46,
+      "volume": 34953000
     }
   },
-  "updated_at": "2026-12-01T04:03:49+00:00"
+  "updated_at": "2026-12-02T11:56:20+00:00"
 }
