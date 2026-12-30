@@ -1,52 +1,52 @@
 {
   "errors": [],
-  "market_date": "2026-12-29",
+  "market_date": "2026-12-30",
   "tickers": {
     "AAPL": {
-      "change_pct": -0.05,
-      "days_to_earnings": 30,
+      "change_pct": -1.04,
+      "days_to_earnings": 29,
       "name": "Apple Inc.",
       "next_earnings": "2027-01-28",
-      "prev_close": 343.71,
-      "price": 343.53,
-      "volume": 14213463
+      "prev_close": 342.76,
+      "price": 339.18,
+      "volume": 13857064
     },
     "AMZN": {
-      "change_pct": 0.01,
-      "days_to_earnings": 37,
+      "change_pct": -0.87,
+      "days_to_earnings": 36,
       "name": "Amazon.com, Inc.",
       "next_earnings": "2027-02-04",
-      "prev_close": 273.93,
-      "price": 273.955,
-      "volume": 13662450
+      "prev_close": 273.86,
+      "price": 271.47,
+      "volume": 14159164
     },
     "MSFT": {
-      "change_pct": -0.67,
-      "days_to_earnings": 29,
+      "change_pct": -0.1,
+      "days_to_earnings": 28,
       "name": "Microsoft Corporation",
       "next_earnings": "2027-01-27",
-      "prev_close": 464.7766,
-      "price": 461.67,
-      "volume": 7876794
+      "prev_close": 460.9008,
+      "price": 460.46,
+      "volume": 8633364
     },
     "NVDA": {
-      "change_pct": -1.31,
-      "days_to_earnings": 57,
+      "change_pct": -2.43,
+      "days_to_earnings": 56,
       "name": "NVIDIA Corporation",
       "next_earnings": "2027-02-24",
-      "prev_close": 141.9091,
-      "price": 140.052,
-      "volume": 117075187
+      "prev_close": 139.7114,
+      "price": 136.31,
+      "volume": 117337415
     },
     "TSLA": {
-      "change_pct": -0.18,
-      "days_to_earnings": 29,
+      "change_pct": 0.73,
+      "days_to_earnings": 28,
       "name": "Tesla, Inc.",
       "next_earnings": "2027-01-27",
-      "prev_close": 384.78,
-      "price": 384.07,
-      "volume": 13011303
+      "prev_close": 383.15,
+      "price": 385.935,
+      "volume": 14124775
     }
   },
-  "updated_at": "2026-12-29T20:55:08+00:00"
+  "updated_at": "2026-12-30T20:23:01+00:00"
 }
